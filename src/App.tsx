@@ -273,7 +273,7 @@ function App() {
         <button className="icon-button" onClick={() => changeMode(theme.mode === 'dark' ? 'light' : 'dark')} aria-label={`Activer le mode ${theme.mode === 'dark' ? 'clair' : 'sombre'}`}>
           <Icon name={theme.mode === 'dark' ? 'sun' : 'moon'} size={18} />
         </button>
-        <a className="button small desktop-cv" href="/CV-Mamadou-Baba-Balde.pdf" download><Icon name="download" size={17} /> CV</a>
+        <a className="button small desktop-cv" href={`${import.meta.env.BASE_URL}CV-Mamadou-Baba-Balde.pdf`} download><Icon name="download" size={17} /> CV</a>
         <button className="icon-button menu-button" onClick={() => setMenuOpen(true)} aria-label="Ouvrir le menu"><Icon name="menu" /></button>
       </div>
     </header>
@@ -282,7 +282,7 @@ function App() {
       <button className="icon-button close-menu" onClick={() => setMenuOpen(false)} aria-label="Fermer le menu"><Icon name="x" /></button>
       <span className="eyebrow"><span />Navigation</span>
       <nav>{navItems.map(([label, target], index) => <a key={target} href={`#${target}`} onClick={() => setMenuOpen(false)}><small>0{index + 1}</small>{label}</a>)}</nav>
-      <a className="button primary" href="/CV-Mamadou-Baba-Balde.pdf" download><Icon name="download" /> Télécharger mon CV</a>
+      <a className="button primary" href={`${import.meta.env.BASE_URL}CV-Mamadou-Baba-Balde.pdf`} download><Icon name="download" /> Télécharger mon CV</a>
     </div>
 
     <div className={`customizer-layer ${customizerOpen ? 'open' : ''}`} aria-hidden={!customizerOpen}>
@@ -362,7 +362,7 @@ function App() {
             <div className="type-line"><span>&gt;_</span> {typedText}<i /></div>
             <p className="hero-description">Étudiant en informatique, spécialisé en <strong>réseaux et cybersécurité</strong>. Je construis aujourd’hui les compétences qui protégeront les infrastructures de demain.</p>
             <div className="hero-actions">
-              <a className="button primary" href="/CV-Mamadou-Baba-Balde.pdf" download><Icon name="download" /> Télécharger mon CV</a>
+              <a className="button primary" href={`${import.meta.env.BASE_URL}CV-Mamadou-Baba-Balde.pdf`} download><Icon name="download" /> Télécharger mon CV</a>
               <a className="button ghost" href="#projets">Découvrir mes projets <Icon name="arrow" /></a>
             </div>
             <div className="hero-meta">
