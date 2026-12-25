@@ -210,6 +210,11 @@
 .contact-copy h2 em { color: var(--blue-bright); font-style: normal; }
 .contact-copy > p { color: var(--muted); font-size: 12px; line-height: 1.75; max-width: 470px; margin: 24px 0 37px; }
 .contact-list { display: grid; gap: 13px; }
+.contact-phone-row { min-width: 0; display: flex; align-items: center; gap: 10px; }
+.contact-phone-info { min-width: 0; flex: 1; color: var(--text); display: flex; gap: 14px; align-items: center; text-decoration: none; }
+.contact-phone-info > span { width: 40px; height: 40px; flex: 0 0 40px; border: 1px solid var(--line-strong); color: var(--blue-bright); display: grid; place-items: center; }
+.whatsapp-button { min-height: 38px; flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 0 11px; border: 1px solid color-mix(in srgb, #25d366 38%, var(--line)); border-radius: 5px; background: color-mix(in srgb, #25d366 8%, var(--surface)); color: #57df83; font-size: 9px; font-weight: 700; text-decoration: none; transition: transform .25s ease, background .25s ease, border-color .25s ease; }
+.whatsapp-button:hover { transform: translateY(-2px); border-color: #25d366; background: color-mix(in srgb, #25d366 15%, var(--surface)); }
 .contact-list > a, .contact-list > div { color: var(--text); display: flex; gap: 14px; align-items: center; text-decoration: none; }
 .contact-list > * > span { width: 40px; height: 40px; border: 1px solid var(--line-strong); color: var(--blue-bright); display: grid; place-items: center; }
 .contact-list small { color: var(--muted); display: block; font-size: 7px; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 4px; }
@@ -393,6 +398,8 @@ footer > small { position: absolute; bottom: 9px; left: 50%; transform: translat
   .experience-grid { grid-template-columns: 1fr; }
   .contact-layout { grid-template-columns: 1fr; gap: 55px; }
   .contact-form { padding: 25px 20px; }
+  .whatsapp-button span { display: none; }
+  .whatsapp-button { width: 38px; padding: 0; }
   footer { grid-template-columns: 1fr 1fr; gap: 20px; }
   footer > p { display: none; }
   .project-modal { padding: 0; }

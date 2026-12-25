@@ -25,6 +25,7 @@ type IconName =
   | 'terminal'
   | 'tool'
   | 'user'
+  | 'whatsapp'
   | 'x'
 
 function Icon({ name, size = 20 }: { name: IconName; size?: number }) {
@@ -52,6 +53,7 @@ function Icon({ name, size = 20 }: { name: IconName; size?: number }) {
     terminal: <><path d="m4 17 6-5-6-5" /><path d="M12 19h8" /></>,
     tool: <><path d="M14.7 6.3a4 4 0 0 0-5-5l2.1 2.1-8.4 8.4a2 2 0 0 0 2.8 2.8l8.4-8.4 2.1 2.1a4 4 0 0 0-2-2Z" /><path d="m15 15 6 6" /></>,
     user: <><circle cx="12" cy="8" r="4" /><path d="M4 22a8 8 0 0 1 16 0" /></>,
+    whatsapp: <><path d="M20.1 11.7a8.1 8.1 0 0 1-12.3 6.9L4 19.5l1.1-3.6a8.1 8.1 0 1 1 15-4.2Z" /><path d="M8.2 8.2c.2-.4.4-.5.7-.5h.4c.2 0 .4.2.5.4l.7 1.6c.1.2 0 .4-.1.5l-.5.6c-.2.2-.2.3-.1.5.4.7.9 1.2 1.5 1.6.7.4 1.2.5 1.5.2l.5-.6c.2-.2.4-.2.6-.1l1.5.7c.2.1.3.2.3.4-.1.6-.4 1-.8 1.3-.4.3-1 .4-1.7.1-1-.3-2-.9-2.9-1.9-1.1-1.1-1.7-2.1-1.9-3-.1-.6 0-1.2.3-1.7Z" /></>,
     x: <path d="m6 6 12 12M18 6 6 18" />,
   }
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>
@@ -260,7 +262,7 @@ function App() {
     <div className="cursor-dot" />
     <header className={`topbar ${scrolled ? 'scrolled' : ''}`}>
       <a className="brand" href="#accueil" aria-label="Accueil">
-        <span>MB</span><b>Mamadou Baldé</b>
+        <span>MBB</span><b>Mamadou Baba Baldé</b>
       </a>
       <nav className="desktop-nav" aria-label="Navigation principale">
         {navItems.map(([label, target]) => <a key={target} href={`#${target}`}>{label}</a>)}
@@ -373,7 +375,7 @@ function App() {
           <div className="hero-visual">
             <div className="visual-frame">
               <img src={cyberNetwork} alt="Visualisation abstraite d'une infrastructure réseau sécurisée" />
-              <div className="avatar"><span>MB</span><small>Réseaux & Cyber</small></div>
+              <div className="avatar"><span>MBB</span><small>Réseaux & Cyber</small></div>
               <div className="status-chip"><i /><div><small>SYSTEM STATUS</small><b>ONLINE</b></div></div>
               <div className="code-chip"><Icon name="terminal" size={17} /><code>secure_connection()</code></div>
             </div>
@@ -481,7 +483,10 @@ function App() {
             <p>Vous recherchez un stagiaire motivé ou souhaitez échanger autour des réseaux et de la cybersécurité ? Je serais ravi de vous lire.</p>
             <div className="contact-list">
               <a href="mailto:mamadoubabab03@gmail.com"><span><Icon name="mail" /></span><div><small>Email</small><b>mamadoubabab03@gmail.com</b></div></a>
-              <a href="tel:+224626642147"><span><Icon name="phone" /></span><div><small>Téléphone</small><b>+224 626 642 147</b></div></a>
+              <div className="contact-phone-row">
+                <a className="contact-phone-info" href="tel:+224626642147"><span><Icon name="phone" /></span><div><small>Téléphone</small><b>+224 626 642 147</b></div></a>
+                <a className="whatsapp-button" href="https://wa.me/224626642147" target="_blank" rel="noreferrer noopener" aria-label="Écrire à Mamadou Baba Baldé sur WhatsApp"><Icon name="whatsapp" size={17} /><span>WhatsApp</span></a>
+              </div>
               <div><span><Icon name="location" /></span><div><small>Localisation</small><b>Lambanyi, Conakry, Guinée</b></div></div>
             </div>
             <div className="socials">
@@ -503,7 +508,7 @@ function App() {
     </main>
 
     <footer>
-      <a className="brand" href="#accueil"><span>MB</span><b>Mamadou Baldé</b></a>
+      <a className="brand" href="#accueil"><span>MBB</span><b>Mamadou Baba Baldé</b></a>
       <p>Étudiant en Réseaux & Cybersécurité</p>
       <a href="#accueil">Retour en haut <span>↑</span></a>
       <small>© 2026 Mamadou Baba Baldé. Conçu avec rigueur à Conakry.</small>
