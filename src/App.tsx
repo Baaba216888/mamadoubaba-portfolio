@@ -1,5 +1,6 @@
 import { FormEvent, useEffect, useMemo, useState } from 'react'
 import cyberNetwork from './assets/cyber-network.webp'
+import DesignCases from './DesignCases'
 
 type IconName =
   | 'arrow'
@@ -64,6 +65,7 @@ const navItems = [
   ['À propos', 'apropos'],
   ['Compétences', 'competences'],
   ['Projets', 'projets'],
+  ['UI/UX', 'design'],
   ['Parcours', 'parcours'],
   ['Contact', 'contact'],
 ]
@@ -447,6 +449,8 @@ function App() {
           </article>)}
         </div>
       </section>
+
+      <DesignCases />
 
       <section id="parcours" className="section journey-section">
         <div className="journey-layout">
